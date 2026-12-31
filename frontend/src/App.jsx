@@ -29,7 +29,7 @@ function App() {
     formData.append('file', file)
 
     try {
-      const response = await fetch('http://127.0.0.1:8000/scan', {
+      const response = await fetch('https://securecode-ai-2xx8.onrender.com/scan', {
         method: 'POST',
         body: formData
       })
@@ -60,7 +60,7 @@ setReport(data)
       const originalCode = await file.text()
 
       const response = await fetch(
-        'http://127.0.0.1:8000/generate-patch',
+        'https://securecode-ai-2xx8.onrender.com/generate-patch',
         {
           method: 'POST',
           headers: {
@@ -92,7 +92,7 @@ setReport(data)
 
   try {
     const response = await fetch(
-      'http://127.0.0.1:8000/generate-report',
+      'https://securecode-ai-2xx8.onrender.com/generate-report',
       {
         method: 'POST',
         headers: {
@@ -166,7 +166,7 @@ setReport(data)
 
   try {
     const response = await fetch(
-      'http://127.0.0.1:8000/validate-patch',
+      'https://securecode-ai-2xx8.onrender.com/validate-patch',
       {
         method: 'POST',
         headers: {
